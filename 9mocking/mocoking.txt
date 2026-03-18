@@ -1,0 +1,7 @@
+mocking is basically used fake objects instead of real scenarios for testing.
+for eg:
+we wanna print 
+1 sleep 2 sleep 3 sleep
+
+to test it out, we can use a counter instead of real sleep,
+like 1 cnt++ 2 cnt++ 3 cnt++
